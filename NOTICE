@@ -1,0 +1,10 @@
+DocsStringsWrite
+
+An independent Rust implementation of the idea in chrisdbeard/rustdocstring
+(https://github.com/chrisdbeard/rustdocstring, MIT) - generating structured
+Rust doc comments from a syn AST. No source code from that project was
+copied; the implementation and its terminal-first CLI/MCP design are
+written from scratch.
+
+Third-party Rust crates keep their own licenses; see Cargo.lock and the
+crate metadata in the offline registry.

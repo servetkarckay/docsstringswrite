@@ -1,0 +1,27 @@
+[package]
+name = "docsstringswrite"
+version = "0.2.0"
+edition = "2021"
+description = "DocsStringsWrite - generate structured Rust doc comments (///) for functions, structs and enums; CLI and MCP server for OpenCode"
+license = "MIT"
+rust-version = "1.80"
+
+[[bin]]
+name = "docsstringswrite"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4.5", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+libc = "0.2"
+syn = { version = "3.0", features = ["full", "parsing", "printing"] }
+proc-macro2 = { version = "1", features = ["span-locations"] }
+quote = "1"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true
